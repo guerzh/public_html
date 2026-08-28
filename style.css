@@ -133,9 +133,9 @@ strong {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: #8F001A; /* UofT Maroon */
+    background: #ffffff;
     backdrop-filter: blur(10px);
-    border-bottom: none;
+    border-bottom: 1px solid var(--color-border);
     padding: var(--space-sm) 0;
 }
 
@@ -150,7 +150,7 @@ strong {
     font-family: var(--font-heading);
     font-size: 1.65rem;
     font-weight: 500;
-    color: white;
+    color: var(--color-accent);
     text-decoration: none;
     border-bottom: none;
     transition: opacity var(--transition-fast);
@@ -170,8 +170,8 @@ strong {
     padding: var(--space-xs) var(--space-sm);
     font-size: 0.95rem;
     font-weight: 500;
-    color: white;
-    background: #1e3a5f;
+    color: var(--color-accent);
+    background: transparent;
     border-radius: 6px;
     border-bottom: none;
     transition: all var(--transition-fast);
@@ -179,8 +179,8 @@ strong {
 
 .nav__link:hover,
 .nav__link--active {
-    color: white;
-    background: #2d5a87;
+    color: var(--color-accent-hover);
+    background: #eaf0f7;
     border-bottom: none;
 }
 
@@ -416,6 +416,21 @@ strong {
     height: 8px;
     background: var(--color-accent);
     border-radius: 50%;
+}
+
+/* Course groups (paragraph form) */
+.course-group {
+    line-height: 1.9;
+    margin-bottom: var(--space-md);
+}
+
+.course-group__title {
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.course-group .course-item__name {
+    color: var(--color-text-secondary);
 }
 
 /* Course List */
