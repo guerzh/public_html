@@ -133,9 +133,9 @@ strong {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: #ffffff;
+    background: #002A5C; /* UofT Blue */
     backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--color-border);
+    border-bottom: none;
     padding: var(--space-sm) 0;
 }
 
@@ -150,7 +150,7 @@ strong {
     font-family: var(--font-heading);
     font-size: 1.65rem;
     font-weight: 500;
-    color: var(--color-accent);
+    color: white;
     text-decoration: none;
     border-bottom: none;
     transition: opacity var(--transition-fast);
@@ -170,7 +170,7 @@ strong {
     padding: var(--space-xs) var(--space-sm);
     font-size: 0.95rem;
     font-weight: 500;
-    color: var(--color-accent);
+    color: white;
     background: transparent;
     border-radius: 6px;
     border-bottom: none;
@@ -179,8 +179,8 @@ strong {
 
 .nav__link:hover,
 .nav__link--active {
-    color: var(--color-accent-hover);
-    background: #eaf0f7;
+    color: white;
+    background: rgba(255, 255, 255, 0.18);
     border-bottom: none;
 }
 
